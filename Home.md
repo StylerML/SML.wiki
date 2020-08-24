@@ -1,5 +1,5 @@
 Welcome to the SML wiki!
-SML is a mix of HTML (HyperText Markup Language) and CSS (Cascading StyleSheets). The syntax is as follows:
+SML is a mix of HTML (**H**yper**T**ext **M**arkup **L**anguage) and CSS (**C**ascading **S**tyle**S**heets). The syntax is as follows:
 ```html
   <element style="value">Hello SML!</element>
 ```
